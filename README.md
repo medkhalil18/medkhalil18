@@ -1,4 +1,4 @@
-<h1 align="center">Khalil Hamzaoui</h1>
+<h1 align="center">Mohamed Khalil Hamzaoui</h1>
 <p align="center"><strong>Software engineering student · Full-stack web development</strong></p>
 <p align="center">Tunisia 🇹🇳</p>
 
