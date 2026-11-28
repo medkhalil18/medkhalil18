@@ -1,15 +1,19 @@
 <h1 align="center">Mohamed Khalil Hamzaoui</h1>
-<p align="center"><strong>Software engineering student · Full-stack web development</strong></p>
+<p align="center"><strong>Computer Science Engineering · Cybersecurity · Competitive Programming</strong></p>
 <p align="center">Tunisia 🇹🇳</p>
 
 ## About me
 
-I build web apps with React and Node.js and enjoy figuring out what happens behind the interface, from database queries to authentication.
+I’m a computer science engineering student at the Higher Institute of Computer Science and Multimedia of Sfax. I build full-stack web apps and I’m especially interested in cybersecurity, bug bounty, and competitive programming.
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-khalil-hamzaoui-9569a940a/)
 
 ## Selected projects
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| **FinFlow** | Budgeting app for freelancers with monthly income allocation and daily expense tracking. | Next.js · Supabase · Drizzle ORM |
+| **Traffic Review** | Academic web app built with a three-tier architecture and a relational database. | Java EE · JSP · Servlets · MySQL |
 | [**DriveEase**](https://github.com/medkhalil18/driveease) | Find and book rental cars. The admin dashboard manages vehicles, bookings, and discount coupons. | Next.js · PostgreSQL · Drizzle ORM |
 | [**WealthOS**](https://github.com/medkhalil18/wealthOS) | Personal finance dashboard with sign-in and persistent data storage. | JavaScript · Express · SQLite |
 | [**FlowPilot**](https://github.com/medkhalil18/FlowPilot) | Responsive landing page for a project management product, with animated interactions. | React · TypeScript · Tailwind CSS · Framer Motion |
@@ -28,8 +32,11 @@ I build web apps with React and Node.js and enjoy figuring out what happens behi
 
 ![Git](https://img.shields.io/badge/Git-B63B27?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-45424F?style=flat-square&logo=linux&logoColor=white)
 
-## Currently learning
+## Cybersecurity & competitive programming
 
-- **Web application security** — authentication and access control
-- **Software modeling and data validation** — UML, XML, and XSD
-- **Systems fundamentals** — Linux, networking, and Python
+- **Web security and bug bounty** — I’m learning how web apps handle authentication, sessions, and access control through hands-on practice.
+- **Competitive programming** — I solve problems on Codeforces, CSES, and LeetCode to sharpen my algorithms and data structures skills.
+
+## Certification
+
+- **Coding with Python** — GoMyCode
